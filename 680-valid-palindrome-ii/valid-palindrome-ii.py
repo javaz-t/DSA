@@ -18,12 +18,11 @@ class Solution(object):
         l,r = 0,len(s)-1
         
         while(l<r):
-            if s[l]==s[r]:
-                l+=1
-                r-=1
-            else:
-                return (isPalidrome(l,r-1) or isPalidrome(l+1,r)) 
-               
+            if s[l]!=s[r]:
+                return (isPalidrome(l,r-1) or isPalidrome(l+1,r))
+            l+=1
+            r-=1
+            
         return True
 
           
