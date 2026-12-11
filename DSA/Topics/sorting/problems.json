@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T07:10:11.681Z",
+  "updatedAt": "2026-12-11T07:10:21.517Z",
   "problems": [
     {
       "frontendId": "169",
@@ -24,6 +24,26 @@
           "path": "DSA/0169-majority-element/0169-majority-element.py",
           "sha": "5853f777a79ba111a4cd5d39138a6e347f5db8f2",
           "lastSyncedAt": "2026-12-11T07:09:10.847Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "DSA/0217-contains-duplicate/",
+      "readmePath": "DSA/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "DSA/0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "6a23b66b2c71ecfdd8d866c6903bc1e77bed9709",
+          "lastSyncedAt": "2026-12-11T07:10:21.517Z"
         }
       ]
     },
