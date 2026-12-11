@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-11T07:11:10.015Z",
+  "problems": [
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "DSA/0152-maximum-product-subarray/",
+      "readmePath": "DSA/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0152-maximum-product-subarray.py",
+          "path": "DSA/0152-maximum-product-subarray/0152-maximum-product-subarray.py",
+          "sha": "78e9b5b32fb0558e416d3a39864c47f57014f11a",
+          "lastSyncedAt": "2026-12-11T07:11:10.015Z"
+        }
+      ]
+    }
+  ]
+}
