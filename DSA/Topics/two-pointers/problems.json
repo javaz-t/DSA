@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T07:09:04.174Z",
+  "updatedAt": "2026-12-11T07:09:38.578Z",
   "problems": [
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "DSA/0027-remove-element/",
+      "readmePath": "DSA/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "DSA/0027-remove-element/0027-remove-element.py",
+          "sha": "a8dc1da1c8c6a46f1926c83d0f9c598bdb1230e4",
+          "lastSyncedAt": "2026-12-11T07:09:38.578Z"
+        }
+      ]
+    },
     {
       "frontendId": "125",
       "title": "Valid Palindrome",
