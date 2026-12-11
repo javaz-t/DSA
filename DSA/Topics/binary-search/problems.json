@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T07:10:58.684Z",
+  "updatedAt": "2026-12-11T07:11:19.385Z",
   "problems": [
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "DSA/0033-search-in-rotated-sorted-array/",
+      "readmePath": "DSA/0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0033-search-in-rotated-sorted-array.py",
+          "path": "DSA/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.py",
+          "sha": "8ec854e4c9d9b35d5f75fd7f416254da5efe0a96",
+          "lastSyncedAt": "2026-12-11T07:11:19.385Z"
+        }
+      ]
+    },
     {
       "frontendId": "167",
       "title": "Two Sum II - Input Array Is Sorted",
