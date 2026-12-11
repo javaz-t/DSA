@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T07:09:38.578Z",
+  "updatedAt": "2026-12-11T07:09:52.000Z",
   "problems": [
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "DSA/0014-longest-common-prefix/",
+      "readmePath": "DSA/0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0014-longest-common-prefix.py",
+          "path": "DSA/0014-longest-common-prefix/0014-longest-common-prefix.py",
+          "sha": "1e5273a3a1b45f388fc10f12993db4428862c639",
+          "lastSyncedAt": "2026-12-11T07:09:52.000Z"
+        }
+      ]
+    },
     {
       "frontendId": "27",
       "title": "Remove Element",
