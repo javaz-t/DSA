@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T07:08:45.473Z",
+  "updatedAt": "2026-12-11T07:08:57.459Z",
   "problems": [
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "DSA/0125-valid-palindrome/",
+      "readmePath": "DSA/0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0125-valid-palindrome.py",
+          "path": "DSA/0125-valid-palindrome/0125-valid-palindrome.py",
+          "sha": "fdae2c13fec2cdeee3c85324e9615d9c14771a3c",
+          "lastSyncedAt": "2026-12-11T07:08:57.459Z"
+        }
+      ]
+    },
     {
       "frontendId": "680",
       "title": "Valid Palindrome II",
