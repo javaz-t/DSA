@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T07:11:45.083Z",
+  "updatedAt": "2026-12-11T07:11:55.370Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "DSA/0053-maximum-subarray/0053-maximum-subarray.py",
           "sha": "e60ec39b412bb2a6f9783a795f747ec76fba5149",
           "lastSyncedAt": "2026-12-11T07:11:45.083Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "problemName": "0121-best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "folderPath": "DSA/0121-best-time-to-buy-and-sell-stock/",
+      "readmePath": "DSA/0121-best-time-to-buy-and-sell-stock/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0121-best-time-to-buy-and-sell-stock.py",
+          "path": "DSA/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py",
+          "sha": "f714c58e7b99c8bef1d77cd486e32c9ad062cb3a",
+          "lastSyncedAt": "2026-12-11T07:11:55.370Z"
         }
       ]
     },
