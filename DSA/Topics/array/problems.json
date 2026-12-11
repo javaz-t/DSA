@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T07:10:30.448Z",
+  "updatedAt": "2026-12-11T07:10:39.859Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "DSA/0014-longest-common-prefix/0014-longest-common-prefix.py",
           "sha": "1e5273a3a1b45f388fc10f12993db4428862c639",
           "lastSyncedAt": "2026-12-11T07:09:52.000Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "DSA/0015-3sum/",
+      "readmePath": "DSA/0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0015-3sum.py",
+          "path": "DSA/0015-3sum/0015-3sum.py",
+          "sha": "c28578d369972664914a2fb8781a71d80061f50b",
+          "lastSyncedAt": "2026-12-11T07:10:39.859Z"
         }
       ]
     },
